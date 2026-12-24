@@ -1,0 +1,275 @@
+{
+  "seed": 42,
+  "tensorflow": "2.21.0",
+  "keras": "3.15.1",
+  "imagenet_sha256": "f8aff69536bd77a692c594f559c798c19bf7f3f36668fc9fa00b21c6aab4797c",
+  "loss": "sparse_categorical_crossentropy",
+  "optimizer": "Adam",
+  "head": {
+    "epochs": 30,
+    "lr": 0.001,
+    "batch": 64,
+    "patience": 5
+  },
+  "fine_tune": {
+    "epochs": 8,
+    "lr": 2e-05,
+    "batch": 8,
+    "patience": 3
+  },
+  "views": 4,
+  "dropout": 0.3,
+  "class_weights": {
+    "cardboard": 1.0412473678588867,
+    "glass": 0.9373221397399902,
+    "metal": 1.033940315246582,
+    "paper": 0.8572980165481567,
+    "plastic": 0.9539132118225098,
+    "trash": 1.7846081256866455
+  },
+  "total_parameters": 2265670,
+  "train_size": 1764,
+  "validation_size": 378,
+  "manifest_sha256": {
+    "train": "78990b54d9d6b3c48ee47da7a38ce4ec48e697d2cfcd90e2394ea378be9ef23a",
+    "validation": "27438be15d509151351715ea46a1d11c3fcd6c5a09d66a8249fad63d0beacf74"
+  },
+  "selected": {
+    "stage": "fine_tune",
+    "epoch": 8,
+    "trainable_parameters": 1202566,
+    "last_batch_loss": 0.12156243622303009,
+    "val_macro_f1": 0.8413136542786587,
+    "val_accuracy": 0.873015873015873,
+    "val_loss": 0.42225077748298645
+  },
+  "loss_note": "Recorded by the first version of train.py, where train_on_batch() returned only the last batch's own loss (4 photos in fine-tuning, 16 feature rows in the head stage). Kept as last_batch_loss; it is not the epoch's training loss. train.py now records the epoch mean as train_loss. Validation values are unaffected.",
+  "history": [
+    {
+      "stage": "head",
+      "epoch": 1,
+      "trainable_parameters": 7686,
+      "last_batch_loss": 1.153918743133545,
+      "val_macro_f1": 0.7625827387193657,
+      "val_accuracy": 0.7857142857142857,
+      "val_loss": 0.6134059429168701
+    },
+    {
+      "stage": "head",
+      "epoch": 2,
+      "trainable_parameters": 7686,
+      "last_batch_loss": 0.38720375299453735,
+      "val_macro_f1": 0.795029497192217,
+      "val_accuracy": 0.8174603174603174,
+      "val_loss": 0.5456750988960266
+    },
+    {
+      "stage": "head",
+      "epoch": 3,
+      "trainable_parameters": 7686,
+      "last_batch_loss": 0.6110540628433228,
+      "val_macro_f1": 0.8005081507526891,
+      "val_accuracy": 0.8253968253968254,
+      "val_loss": 0.5172309875488281
+    },
+    {
+      "stage": "head",
+      "epoch": 4,
+      "trainable_parameters": 7686,
+      "last_batch_loss": 0.23845267295837402,
+      "val_macro_f1": 0.7970197359198208,
+      "val_accuracy": 0.8333333333333334,
+      "val_loss": 0.4963589608669281
+    },
+    {
+      "stage": "head",
+      "epoch": 5,
+      "trainable_parameters": 7686,
+      "last_batch_loss": 0.3539275527000427,
+      "val_macro_f1": 0.7918334454945906,
+      "val_accuracy": 0.8227513227513228,
+      "val_loss": 0.51004558801651
+    },
+    {
+      "stage": "head",
+      "epoch": 6,
+      "trainable_parameters": 7686,
+      "last_batch_loss": 0.28813406825065613,
+      "val_macro_f1": 0.8029804939285198,
+      "val_accuracy": 0.8306878306878307,
+      "val_loss": 0.4969647228717804
+    },
+    {
+      "stage": "head",
+      "epoch": 7,
+      "trainable_parameters": 7686,
+      "last_batch_loss": 0.16686981916427612,
+      "val_macro_f1": 0.7932718153940009,
+      "val_accuracy": 0.8201058201058201,
+      "val_loss": 0.4906919300556183
+    },
+    {
+      "stage": "head",
+      "epoch": 8,
+      "trainable_parameters": 7686,
+      "last_batch_loss": 0.27527064085006714,
+      "val_macro_f1": 0.807025443670678,
+      "val_accuracy": 0.8386243386243386,
+      "val_loss": 0.4854882061481476
+    },
+    {
+      "stage": "head",
+      "epoch": 9,
+      "trainable_parameters": 7686,
+      "last_batch_loss": 0.39704084396362305,
+      "val_macro_f1": 0.8065631187209364,
+      "val_accuracy": 0.8306878306878307,
+      "val_loss": 0.4951292872428894
+    },
+    {
+      "stage": "head",
+      "epoch": 10,
+      "trainable_parameters": 7686,
+      "last_batch_loss": 0.35459959506988525,
+      "val_macro_f1": 0.8011794876487097,
+      "val_accuracy": 0.8333333333333334,
+      "val_loss": 0.49959519505500793
+    },
+    {
+      "stage": "head",
+      "epoch": 11,
+      "trainable_parameters": 7686,
+      "last_batch_loss": 0.17473219335079193,
+      "val_macro_f1": 0.8089766276193556,
+      "val_accuracy": 0.8359788359788359,
+      "val_loss": 0.5047650933265686
+    },
+    {
+      "stage": "head",
+      "epoch": 12,
+      "trainable_parameters": 7686,
+      "last_batch_loss": 0.07163295149803162,
+      "val_macro_f1": 0.8144824510561856,
+      "val_accuracy": 0.8412698412698413,
+      "val_loss": 0.4967598021030426
+    },
+    {
+      "stage": "head",
+      "epoch": 13,
+      "trainable_parameters": 7686,
+      "last_batch_loss": 0.20522084832191467,
+      "val_macro_f1": 0.8129068998634215,
+      "val_accuracy": 0.8412698412698413,
+      "val_loss": 0.49269023537635803
+    },
+    {
+      "stage": "head",
+      "epoch": 14,
+      "trainable_parameters": 7686,
+      "last_batch_loss": 0.12800335884094238,
+      "val_macro_f1": 0.8015614457862076,
+      "val_accuracy": 0.8333333333333334,
+      "val_loss": 0.5260016322135925
+    },
+    {
+      "stage": "head",
+      "epoch": 15,
+      "trainable_parameters": 7686,
+      "last_batch_loss": 0.26258400082588196,
+      "val_macro_f1": 0.8054510374123302,
+      "val_accuracy": 0.8386243386243386,
+      "val_loss": 0.5130806565284729
+    },
+    {
+      "stage": "head",
+      "epoch": 16,
+      "trainable_parameters": 7686,
+      "last_batch_loss": 0.06526677310466766,
+      "val_macro_f1": 0.8136981047420745,
+      "val_accuracy": 0.8386243386243386,
+      "val_loss": 0.4894310235977173
+    },
+    {
+      "stage": "head",
+      "epoch": 17,
+      "trainable_parameters": 7686,
+      "last_batch_loss": 0.4692605435848236,
+      "val_macro_f1": 0.7827960931732889,
+      "val_accuracy": 0.8148148148148148,
+      "val_loss": 0.5070775747299194
+    },
+    {
+      "stage": "fine_tune",
+      "epoch": 1,
+      "trainable_parameters": 1202566,
+      "last_batch_loss": 1.4983264207839966,
+      "val_macro_f1": 0.7947052259441207,
+      "val_accuracy": 0.8121693121693122,
+      "val_loss": 0.5115768909454346
+    },
+    {
+      "stage": "fine_tune",
+      "epoch": 2,
+      "trainable_parameters": 1202566,
+      "last_batch_loss": 0.038537126034498215,
+      "val_macro_f1": 0.7972709381597638,
+      "val_accuracy": 0.828042328042328,
+      "val_loss": 0.4762425124645233
+    },
+    {
+      "stage": "fine_tune",
+      "epoch": 3,
+      "trainable_parameters": 1202566,
+      "last_batch_loss": 0.27529770135879517,
+      "val_macro_f1": 0.824510404162472,
+      "val_accuracy": 0.8412698412698413,
+      "val_loss": 0.44767647981643677
+    },
+    {
+      "stage": "fine_tune",
+      "epoch": 4,
+      "trainable_parameters": 1202566,
+      "last_batch_loss": 0.46854907274246216,
+      "val_macro_f1": 0.8302589064438334,
+      "val_accuracy": 0.8492063492063492,
+      "val_loss": 0.44271120429039
+    },
+    {
+      "stage": "fine_tune",
+      "epoch": 5,
+      "trainable_parameters": 1202566,
+      "last_batch_loss": 0.10102362930774689,
+      "val_macro_f1": 0.8141490326880878,
+      "val_accuracy": 0.8333333333333334,
+      "val_loss": 0.42372429370880127
+    },
+    {
+      "stage": "fine_tune",
+      "epoch": 6,
+      "trainable_parameters": 1202566,
+      "last_batch_loss": 0.8773923516273499,
+      "val_macro_f1": 0.8330653692888929,
+      "val_accuracy": 0.8492063492063492,
+      "val_loss": 0.4587704837322235
+    },
+    {
+      "stage": "fine_tune",
+      "epoch": 7,
+      "trainable_parameters": 1202566,
+      "last_batch_loss": 0.004596896935254335,
+      "val_macro_f1": 0.8260404715498818,
+      "val_accuracy": 0.843915343915344,
+      "val_loss": 0.48212718963623047
+    },
+    {
+      "stage": "fine_tune",
+      "epoch": 8,
+      "trainable_parameters": 1202566,
+      "last_batch_loss": 0.12156243622303009,
+      "val_macro_f1": 0.8413136542786587,
+      "val_accuracy": 0.873015873015873,
+      "val_loss": 0.42225077748298645
+    }
+  ],
+  "elapsed_seconds": 543.76
+}

@@ -1,0 +1,192 @@
+{
+  "checked_at": "2026-12-16T01:30:57+00:00",
+  "model_dir": "models",
+  "model_version": "trashnet-mnv2-v1",
+  "stand_in": false,
+  "keras_version": "3.15.1",
+  "images_checked": 12,
+  "all_probabilities_valid": true,
+  "max_diff_vs_reference": 4.99541282653615e-05,
+  "images": [
+    {
+      "image": "cardboard1.jpg",
+      "true_class": "cardboard",
+      "label": "cardboard",
+      "confidence": 1.0,
+      "probabilities": {
+        "cardboard": 1.0,
+        "glass": 0.0,
+        "metal": 0.0,
+        "paper": 0.0,
+        "plastic": 0.0,
+        "trash": 0.0
+      },
+      "max_diff_vs_reference": 1.1920928955078125e-06
+    },
+    {
+      "image": "cardboard100.jpg",
+      "true_class": "cardboard",
+      "label": "cardboard",
+      "confidence": 0.9987,
+      "probabilities": {
+        "cardboard": 0.9987,
+        "glass": 0.0,
+        "metal": 0.0,
+        "paper": 0.0013,
+        "plastic": 0.0,
+        "trash": 0.0
+      },
+      "max_diff_vs_reference": 2.3163509368928636e-05
+    },
+    {
+      "image": "glass10.jpg",
+      "true_class": "glass",
+      "label": "glass",
+      "confidence": 0.9935,
+      "probabilities": {
+        "cardboard": 0.0,
+        "glass": 0.9935,
+        "metal": 0.0004,
+        "paper": 0.0,
+        "plastic": 0.0061,
+        "trash": 0.0
+      },
+      "max_diff_vs_reference": 2.1377510065212827e-05
+    },
+    {
+      "image": "glass100.jpg",
+      "true_class": "glass",
+      "label": "glass",
+      "confidence": 0.9567,
+      "probabilities": {
+        "cardboard": 0.0,
+        "glass": 0.9567,
+        "metal": 0.0219,
+        "paper": 0.0,
+        "plastic": 0.0214,
+        "trash": 0.0
+      },
+      "max_diff_vs_reference": 4.281481206417151e-05
+    },
+    {
+      "image": "metal10.jpg",
+      "true_class": "metal",
+      "label": "metal",
+      "confidence": 0.9968,
+      "probabilities": {
+        "cardboard": 0.0,
+        "glass": 0.0031,
+        "metal": 0.9968,
+        "paper": 0.0,
+        "plastic": 0.0,
+        "trash": 0.0
+      },
+      "max_diff_vs_reference": 4.99541282653615e-05
+    },
+    {
+      "image": "metal100.jpg",
+      "true_class": "metal",
+      "label": "metal",
+      "confidence": 0.9999,
+      "probabilities": {
+        "cardboard": 0.0,
+        "glass": 0.0001,
+        "metal": 0.9999,
+        "paper": 0.0,
+        "plastic": 0.0,
+        "trash": 0.0
+      },
+      "max_diff_vs_reference": 2.321699392050505e-05
+    },
+    {
+      "image": "paper1.jpg",
+      "true_class": "paper",
+      "label": "paper",
+      "confidence": 0.9425,
+      "probabilities": {
+        "cardboard": 0.0174,
+        "glass": 0.0004,
+        "metal": 0.0041,
+        "paper": 0.9425,
+        "plastic": 0.0162,
+        "trash": 0.0194
+      },
+      "max_diff_vs_reference": 4.665548759512605e-05
+    },
+    {
+      "image": "paper10.jpg",
+      "true_class": "paper",
+      "label": "paper",
+      "confidence": 0.9958,
+      "probabilities": {
+        "cardboard": 0.0,
+        "glass": 0.0,
+        "metal": 0.0027,
+        "paper": 0.9958,
+        "plastic": 0.0001,
+        "trash": 0.0015
+      },
+      "max_diff_vs_reference": 4.7287657856941254e-05
+    },
+    {
+      "image": "plastic100.jpg",
+      "true_class": "plastic",
+      "label": "plastic",
+      "confidence": 0.9994,
+      "probabilities": {
+        "cardboard": 0.0,
+        "glass": 0.0006,
+        "metal": 0.0,
+        "paper": 0.0,
+        "plastic": 0.9994,
+        "trash": 0.0
+      },
+      "max_diff_vs_reference": 2.441006108711008e-05
+    },
+    {
+      "image": "plastic101.jpg",
+      "true_class": "plastic",
+      "label": "plastic",
+      "confidence": 0.9932,
+      "probabilities": {
+        "cardboard": 0.0,
+        "glass": 0.0043,
+        "metal": 0.0,
+        "paper": 0.0024,
+        "plastic": 0.9932,
+        "trash": 0.0001
+      },
+      "max_diff_vs_reference": 3.615430139470846e-05
+    },
+    {
+      "image": "trash1.jpg",
+      "true_class": "trash",
+      "label": "trash",
+      "confidence": 0.9774,
+      "probabilities": {
+        "cardboard": 0.0004,
+        "glass": 0.0001,
+        "metal": 0.0145,
+        "paper": 0.0004,
+        "plastic": 0.0072,
+        "trash": 0.9774
+      },
+      "max_diff_vs_reference": 4.649825021042489e-05
+    },
+    {
+      "image": "trash10.jpg",
+      "true_class": "trash",
+      "label": "trash",
+      "confidence": 0.9798,
+      "probabilities": {
+        "cardboard": 0.0,
+        "glass": 0.0,
+        "metal": 0.0198,
+        "paper": 0.0,
+        "plastic": 0.0004,
+        "trash": 0.9798
+      },
+      "max_diff_vs_reference": 3.750543594360778e-05
+    }
+  ]
+}

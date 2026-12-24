@@ -1,0 +1,22 @@
+{
+ "routes": [
+  "sorting_rules",
+  "my_result",
+  "out_of_scope"
+ ],
+ "threshold": 0.65,
+ "fallback_route": "out_of_scope",
+ "input_dim": 768,
+ "embedding_model": "gemini:gemini-embedding-001:768",
+ "embedding_task": "classification",
+ "hidden_units": 32,
+ "dropout": 0.3,
+ "seed": 42,
+ "trained_on": "2026-12-08",
+ "n_train": 96,
+ "n_valid": 24,
+ "validation_accuracy": 0.9583,
+ "test_accuracy": 1.0,
+ "test_accuracy_with_threshold": 1.0,
+ "parameters": 24707
+}

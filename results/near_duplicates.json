@@ -1,0 +1,30 @@
+{
+  "test_photos": 379,
+  "overall_accuracy": 0.8680738786279684,
+  "cutoffs": [
+    {
+      "similarity_at_least": 0.95,
+      "test_photos": 2,
+      "accuracy_close": 1.0,
+      "accuracy_others": 0.8673740053050398
+    },
+    {
+      "similarity_at_least": 0.9,
+      "test_photos": 8,
+      "accuracy_close": 1.0,
+      "accuracy_others": 0.8652291105121294
+    },
+    {
+      "similarity_at_least": 0.85,
+      "test_photos": 26,
+      "accuracy_close": 1.0,
+      "accuracy_others": 0.8583569405099151
+    },
+    {
+      "similarity_at_least": 0.8,
+      "test_photos": 66,
+      "accuracy_close": 1.0,
+      "accuracy_others": 0.8402555910543131
+    }
+  ]
+}

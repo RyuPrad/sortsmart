@@ -1,0 +1,260 @@
+{
+ "provider": "fake",
+ "embedding_model": "fake:hashed-words:768",
+ "hidden_candidates": {
+  "32": {
+   "accuracy": 0.8,
+   "log_loss": 0.5457358956336975
+  },
+  "64": {
+   "accuracy": 0.7833333333333333,
+   "log_loss": 0.5628554224967957
+  },
+  "128": {
+   "accuracy": 0.7833333333333333,
+   "log_loss": 0.5540803074836731
+  }
+ },
+ "hidden": 32,
+ "threshold_table": [
+  {
+   "threshold": 0.3,
+   "correct": 96,
+   "accuracy": 0.8,
+   "sent_to_fallback": 0,
+   "in_scope_refused": 10,
+   "out_of_scope_answered": 12
+  },
+  {
+   "threshold": 0.35,
+   "correct": 96,
+   "accuracy": 0.8,
+   "sent_to_fallback": 0,
+   "in_scope_refused": 10,
+   "out_of_scope_answered": 12
+  },
+  {
+   "threshold": 0.4,
+   "correct": 97,
+   "accuracy": 0.8083333333333333,
+   "sent_to_fallback": 1,
+   "in_scope_refused": 10,
+   "out_of_scope_answered": 11
+  },
+  {
+   "threshold": 0.45,
+   "correct": 98,
+   "accuracy": 0.8166666666666667,
+   "sent_to_fallback": 7,
+   "in_scope_refused": 10,
+   "out_of_scope_answered": 10
+  },
+  {
+   "threshold": 0.5,
+   "correct": 97,
+   "accuracy": 0.8083333333333333,
+   "sent_to_fallback": 17,
+   "in_scope_refused": 12,
+   "out_of_scope_answered": 9
+  },
+  {
+   "threshold": 0.55,
+   "correct": 98,
+   "accuracy": 0.8166666666666667,
+   "sent_to_fallback": 19,
+   "in_scope_refused": 12,
+   "out_of_scope_answered": 8
+  },
+  {
+   "threshold": 0.6,
+   "correct": 100,
+   "accuracy": 0.8333333333333334,
+   "sent_to_fallback": 25,
+   "in_scope_refused": 12,
+   "out_of_scope_answered": 6
+  },
+  {
+   "threshold": 0.65,
+   "correct": 96,
+   "accuracy": 0.8,
+   "sent_to_fallback": 36,
+   "in_scope_refused": 17,
+   "out_of_scope_answered": 5
+  },
+  {
+   "threshold": 0.7,
+   "correct": 97,
+   "accuracy": 0.8083333333333333,
+   "sent_to_fallback": 40,
+   "in_scope_refused": 19,
+   "out_of_scope_answered": 3
+  },
+  {
+   "threshold": 0.75,
+   "correct": 93,
+   "accuracy": 0.775,
+   "sent_to_fallback": 51,
+   "in_scope_refused": 25,
+   "out_of_scope_answered": 1
+  },
+  {
+   "threshold": 0.8,
+   "correct": 89,
+   "accuracy": 0.7416666666666667,
+   "sent_to_fallback": 56,
+   "in_scope_refused": 29,
+   "out_of_scope_answered": 1
+  },
+  {
+   "threshold": 0.85,
+   "correct": 83,
+   "accuracy": 0.6916666666666667,
+   "sent_to_fallback": 70,
+   "in_scope_refused": 37,
+   "out_of_scope_answered": 0
+  },
+  {
+   "threshold": 0.9,
+   "correct": 71,
+   "accuracy": 0.5916666666666667,
+   "sent_to_fallback": 87,
+   "in_scope_refused": 49,
+   "out_of_scope_answered": 0
+  },
+  {
+   "threshold": 0.95,
+   "correct": 58,
+   "accuracy": 0.48333333333333334,
+   "sent_to_fallback": 102,
+   "in_scope_refused": 62,
+   "out_of_scope_answered": 0
+  }
+ ],
+ "threshold": 0.6,
+ "validation_accuracy": 0.7916666666666666,
+ "epochs_run": 105,
+ "best_epoch": 97,
+ "parameters_by_hand": 24707,
+ "parameters_keras": 24707,
+ "test_accuracy": {
+  "mlp": 0.7555555555555555,
+  "baseline": 0.8222222222222222,
+  "mlp_threshold": 0.7777777777777778
+ },
+ "confusion": {
+  "mlp": [
+   [
+    13,
+    1,
+    1
+   ],
+   [
+    3,
+    11,
+    1
+   ],
+   [
+    2,
+    3,
+    10
+   ]
+  ],
+  "baseline": [
+   [
+    14,
+    1,
+    0
+   ],
+   [
+    1,
+    14,
+    0
+   ],
+   [
+    3,
+    3,
+    9
+   ]
+  ],
+  "mlp_threshold": [
+   [
+    12,
+    0,
+    3
+   ],
+   [
+    1,
+    11,
+    3
+   ],
+   [
+    2,
+    1,
+    12
+   ]
+  ]
+ },
+ "misrouted": [
+  {
+   "text": "What do I do with old ceramic floor tiles?",
+   "true": "sorting_rules",
+   "routed": "out_of_scope",
+   "probabilities": "sorting_rules 0.31, my_result 0.07, out_of_scope 0.63"
+  },
+  {
+   "text": "And the cap - does it stay on?",
+   "true": "sorting_rules",
+   "routed": "out_of_scope",
+   "probabilities": "sorting_rules 0.16, my_result 0.55, out_of_scope 0.29"
+  },
+  {
+   "text": "What kinds of images work best with SortSmart?",
+   "true": "sorting_rules",
+   "routed": "out_of_scope",
+   "probabilities": "sorting_rules 0.56, my_result 0.12, out_of_scope 0.32"
+  },
+  {
+   "text": "What were the runner-up materials for my upload?",
+   "true": "my_result",
+   "routed": "out_of_scope",
+   "probabilities": "sorting_rules 0.44, my_result 0.32, out_of_scope 0.24"
+  },
+  {
+   "text": "Break down the prediction for me",
+   "true": "my_result",
+   "routed": "out_of_scope",
+   "probabilities": "sorting_rules 0.09, my_result 0.36, out_of_scope 0.55"
+  },
+  {
+   "text": "How should I interpret the percentages it showed?",
+   "true": "my_result",
+   "routed": "out_of_scope",
+   "probabilities": "sorting_rules 0.53, my_result 0.17, out_of_scope 0.30"
+  },
+  {
+   "text": "Did it recognize my object correctly?",
+   "true": "my_result",
+   "routed": "sorting_rules",
+   "probabilities": "sorting_rules 0.72, my_result 0.13, out_of_scope 0.15"
+  },
+  {
+   "text": "Draft a birthday message for my mom",
+   "true": "out_of_scope",
+   "routed": "sorting_rules",
+   "probabilities": "sorting_rules 0.70, my_result 0.16, out_of_scope 0.14"
+  },
+  {
+   "text": "Schedule a pickup for my old couch",
+   "true": "out_of_scope",
+   "routed": "my_result",
+   "probabilities": "sorting_rules 0.08, my_result 0.65, out_of_scope 0.27"
+  },
+  {
+   "text": "Who is the mayor of Toronto?",
+   "true": "out_of_scope",
+   "routed": "sorting_rules",
+   "probabilities": "sorting_rules 0.77, my_result 0.06, out_of_scope 0.18"
+  }
+ ],
+ "reload_same": true
+}

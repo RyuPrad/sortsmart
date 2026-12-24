@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.keras binary
+*.npy binary
+*.npz binary
+*.jpg binary
+*.png binary

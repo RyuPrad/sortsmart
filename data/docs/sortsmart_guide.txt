@@ -1,0 +1,18 @@
+SortSmart — User Guide and Responsible Use
+Origin: COMP258 Group 5 SortSmart project design and repository README.
+Licence: Original project material for educational use within the group project; no third-party text reproduced.
+
+Purpose and scope
+SortSmart is an educational application designed to help Toronto residents identify household waste materials and look up disposal instructions. It combines an image classifier with a separate AI assistant. It is not an official municipal service and does not arrange collection, book appointments, or guarantee that an item will be accepted. Its geographical scope is Toronto, Ontario, Canada. Other municipalities may follow different sorting rules.
+
+Using the photo classifier
+Upload a clear JPEG, PNG or WebP image of a single household item. The backend accepts images up to 5 MB by default. For better results, use good lighting, keep the object in focus, and avoid distracting backgrounds or several objects in the same photograph. The Keras classifier is designed to recognize six material classes: cardboard, glass, metal, paper, plastic and trash. It returns a predicted class, confidence and probabilities for the six classes. A prediction is an estimate, not proof of the object's composition or recyclability. A stand-in model used during development is untrained and its predictions must not be relied on.
+
+Asking sorting questions
+Describe the specific item rather than only its material. For example, ask about an empty glass jar or a food-soiled cardboard box. Include relevant details such as food residue, coatings, attached components or remaining contents. Two objects made of the same material can require different disposal methods. The assistant's sorting_rules route searches the indexed knowledge documents and uses retrieved passages to support an answer with source citations. The indexed Waste Wizard document is a selected subset of a 2023 municipal dataset, not a complete or current inventory of all waste items.
+
+Understanding a photo result
+The my_result route explains the most recent classifier prediction available in the conversation session. A user can ask why the classifier predicted a particular material or what the displayed confidence means. If no photo result is available, the assistant asks the user to upload a photo first. An explanation of predicted probabilities does not establish which bin an item belongs in. Ask a separate sorting question to retrieve the relevant disposal information.
+
+Limitations and verification
+Review the cited passages before relying on a generated response. If the sources do not cover an item, the assistant should acknowledge the missing information rather than invent a disposal rule. Check the current official Waste Wizard at https://www.toronto.ca/wastewizard for updated guidance, especially for hazardous or unfamiliar items. The classifier's training dataset mainly contains individual objects photographed against plain backgrounds, so real household photographs may be more difficult to classify. The out_of_scope route provides a controlled refusal for unrelated requests. SortSmart is intended to assist decisions, not replace current municipal instructions or human judgment. The offline fake-model mode is for software testing and demonstration; its generated responses are not real language-model answers.

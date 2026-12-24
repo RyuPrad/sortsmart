@@ -1,0 +1,199 @@
+{
+ "provider": "gemini",
+ "embedding_model": "gemini:gemini-embedding-001:768",
+ "hidden_candidates": {
+  "32": {
+   "accuracy": 0.9833333333333333,
+   "log_loss": 0.04316174238920212
+  },
+  "64": {
+   "accuracy": 0.975,
+   "log_loss": 0.03834569826722145
+  },
+  "128": {
+   "accuracy": 0.975,
+   "log_loss": 0.034477584064006805
+  }
+ },
+ "hidden": 32,
+ "threshold_table": [
+  {
+   "threshold": 0.3,
+   "correct": 118,
+   "accuracy": 0.9833333333333333,
+   "sent_to_fallback": 0,
+   "in_scope_refused": 0,
+   "out_of_scope_answered": 0
+  },
+  {
+   "threshold": 0.35,
+   "correct": 118,
+   "accuracy": 0.9833333333333333,
+   "sent_to_fallback": 0,
+   "in_scope_refused": 0,
+   "out_of_scope_answered": 0
+  },
+  {
+   "threshold": 0.4,
+   "correct": 118,
+   "accuracy": 0.9833333333333333,
+   "sent_to_fallback": 0,
+   "in_scope_refused": 0,
+   "out_of_scope_answered": 0
+  },
+  {
+   "threshold": 0.45,
+   "correct": 118,
+   "accuracy": 0.9833333333333333,
+   "sent_to_fallback": 0,
+   "in_scope_refused": 0,
+   "out_of_scope_answered": 0
+  },
+  {
+   "threshold": 0.5,
+   "correct": 118,
+   "accuracy": 0.9833333333333333,
+   "sent_to_fallback": 0,
+   "in_scope_refused": 0,
+   "out_of_scope_answered": 0
+  },
+  {
+   "threshold": 0.55,
+   "correct": 118,
+   "accuracy": 0.9833333333333333,
+   "sent_to_fallback": 1,
+   "in_scope_refused": 1,
+   "out_of_scope_answered": 0
+  },
+  {
+   "threshold": 0.6,
+   "correct": 118,
+   "accuracy": 0.9833333333333333,
+   "sent_to_fallback": 3,
+   "in_scope_refused": 2,
+   "out_of_scope_answered": 0
+  },
+  {
+   "threshold": 0.65,
+   "correct": 118,
+   "accuracy": 0.9833333333333333,
+   "sent_to_fallback": 3,
+   "in_scope_refused": 2,
+   "out_of_scope_answered": 0
+  },
+  {
+   "threshold": 0.7,
+   "correct": 117,
+   "accuracy": 0.975,
+   "sent_to_fallback": 4,
+   "in_scope_refused": 3,
+   "out_of_scope_answered": 0
+  },
+  {
+   "threshold": 0.75,
+   "correct": 117,
+   "accuracy": 0.975,
+   "sent_to_fallback": 5,
+   "in_scope_refused": 3,
+   "out_of_scope_answered": 0
+  },
+  {
+   "threshold": 0.8,
+   "correct": 116,
+   "accuracy": 0.9666666666666667,
+   "sent_to_fallback": 6,
+   "in_scope_refused": 4,
+   "out_of_scope_answered": 0
+  },
+  {
+   "threshold": 0.85,
+   "correct": 116,
+   "accuracy": 0.9666666666666667,
+   "sent_to_fallback": 6,
+   "in_scope_refused": 4,
+   "out_of_scope_answered": 0
+  },
+  {
+   "threshold": 0.9,
+   "correct": 113,
+   "accuracy": 0.9416666666666667,
+   "sent_to_fallback": 10,
+   "in_scope_refused": 7,
+   "out_of_scope_answered": 0
+  },
+  {
+   "threshold": 0.95,
+   "correct": 111,
+   "accuracy": 0.925,
+   "sent_to_fallback": 14,
+   "in_scope_refused": 9,
+   "out_of_scope_answered": 0
+  }
+ ],
+ "threshold": 0.65,
+ "validation_accuracy": 0.9583333333333334,
+ "epochs_run": 96,
+ "best_epoch": 88,
+ "parameters_by_hand": 24707,
+ "parameters_keras": 24707,
+ "test_accuracy": {
+  "mlp": 1.0,
+  "baseline": 1.0,
+  "mlp_threshold": 1.0
+ },
+ "confusion": {
+  "mlp": [
+   [
+    15,
+    0,
+    0
+   ],
+   [
+    0,
+    15,
+    0
+   ],
+   [
+    0,
+    0,
+    15
+   ]
+  ],
+  "baseline": [
+   [
+    15,
+    0,
+    0
+   ],
+   [
+    0,
+    15,
+    0
+   ],
+   [
+    0,
+    0,
+    15
+   ]
+  ],
+  "mlp_threshold": [
+   [
+    15,
+    0,
+    0
+   ],
+   [
+    0,
+    15,
+    0
+   ],
+   [
+    0,
+    0,
+    15
+   ]
+  ]
+ },
+ "misrouted": [],
+ "reload_same": true
+}
